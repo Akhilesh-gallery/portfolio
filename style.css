@@ -1,0 +1,374 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth; 
+  scroll-padding-top: 150px;
+}
+
+body{
+    background-color: #FDF4E3;
+    overflow-x: hidden;
+}
+
+header{
+    background-color: rgba(250, 250, 250, 0.98);
+    width: 100%;
+    height: 3rem;
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    
+}
+nav{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-right: 8%;
+}
+
+.anav{
+    text-decoration: none;
+    margin: 2rem;
+    color: black;
+    font-size: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+main{
+    margin-top: 3rem;
+}
+
+#hero{
+    background-color: #E3F2FD;
+    width: 100%;
+    height: 33rem;
+}
+
+#my_img{
+    height: 9rem;
+    width: 9rem;
+    border-radius: 50%;
+    margin-left: 43%;
+    margin-top: 2rem;
+}
+
+
+#home_content{
+    text-align: center;
+    line-height: 1.8;
+    margin: 2rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.resume_div{
+    height: 5rem;
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.home_span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid blue;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 3%;
+    height: 3rem;
+    width: 10rem;
+    transition: all;
+    transition-duration: 1s;
+}
+.resume{
+    background-color: white;
+    color: blue;
+}
+
+.home_span:hover{
+    background-color: blue;
+    color:white;
+}
+
+#about_heading{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+#about{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 4rem;
+}
+
+#about_img img{
+    height: 18rem;
+    width: 30rem;
+    border-radius: 0.5rem;
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#about_content{
+    border: 0.2rem inset #cabb9f;
+    padding: 2rem;
+    border-radius: 1rem;
+    height: 14rem;
+}
+
+
+.project_heading{
+    margin-top: 2rem;
+    text-align: center;
+    background-color: rgb(197, 203, 206);
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+#projects{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color: rgb(197, 203, 206);
+    height: 33rem;
+    width: 100%;
+    justify-items: center;
+}
+
+#ml_project, #cpp_project{
+    border: 0.125rem inset  rgb(59, 113, 139);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    width: 80%;
+    height: 25rem;
+}
+
+#ml_project h3, #cpp_project h3{
+    padding-top: 1rem;
+}
+
+#ml_project ul{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 1rem;
+}
+
+#cpp_project ul{
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+}
+
+#skills_heading{
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+#skills{
+    height: 20rem;
+    display: grid;
+    grid-template-columns:15rem repeat(3,1fr);
+}
+
+#program_skill,#ml_skill,#dl_skill,#tool_skill{
+    border: 0.125rem inset  rgb(59, 113, 139);
+    border-radius: 0.5rem;
+    margin-left: 1rem;
+    height: 16.5rem;
+    width: 12rem;
+}
+
+#program_skill span, #tool_skill span{
+    display: inline-block;
+    border: 0.125rem inset  rgb(59, 113, 139);
+    background-color: rgb(96, 159, 186);
+    padding: 0.2rem;
+    border-radius: 40%;
+    margin: 0.4rem;
+}
+
+#ml_skill,#dl_skill,#tool_skill{
+    width: 19rem;
+}
+
+#ml_skill span, #dl_skill span{
+    display: block;
+    background-color: rgb(166, 196, 186);
+    padding: 0.2rem;
+    border-radius: 4%;
+    margin: 0.6rem;
+}
+
+.contact_heading{
+   background-color:  rgba(210, 170, 222, 0.5);
+   text-align: center;
+   padding-top: 2.5rem;
+}
+
+.para{
+    font-size: large;
+}
+
+#contact{
+    width: 100%;
+    height: 20rem;
+    background-color: rgba(210, 170, 222, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+}
+
+#contact_info{
+    border: 0.125rem solid wheat;
+    border-radius: 2%;
+    background-color: burlywood;
+    padding: 2rem;
+    height: 10rem;
+    width: 40%;
+}
+
+#contact_info span{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.8;
+}
+
+#contact_info span a{
+    text-decoration: none;
+    font-size: 1.8;
+}
+
+footer{
+    text-align: center;
+    margin-top: 0.3rem;
+    margin-bottom: 0.3rem;
+}
+
+/* responsive for mobile devices */
+@media (max-width: 768px) {
+
+    nav{
+        justify-content: center;
+        margin-right: 0;
+    }
+
+    .anav{
+        margin: 10px;
+        font-size: 14px;
+    }
+
+    #my_img{
+        margin-left: 33%;
+    }
+
+    .resume_div{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #hero{
+        height: 48rem;
+    }
+
+    /* About Section */
+    #about{
+        grid-template-columns: 1fr;
+        margin: 1rem;
+    }
+
+    #about_img img{
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+        display: block;
+    }
+    #about_content{
+        height: auto;
+    }
+
+    /* Projects Section */
+    #projects{
+        grid-template-columns: 1fr;
+        height: auto;
+        padding-left: 30px;
+        padding-bottom: 10px;
+    }
+
+    #ml_project,
+    #cpp_project{
+        width: 90%;
+        height: auto;
+        margin: 10px 30px 5px 30px;
+    }
+
+    #ml_project ul{
+        display: block;
+    }
+
+    /* Skills Section */
+    #skills{
+        grid-template-columns: 1fr;
+        height: auto;
+        justify-items: center;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    #program_skill,
+    #ml_skill,
+    #dl_skill,
+    #tool_skill{
+        width: 90%;
+        height: auto;
+    }
+
+    /* Contact Section */
+    #contact{
+        height: auto;
+        padding: 40px ;
+    }
+
+    #contact_info{
+        width: 90%;
+        height: auto;
+    }
+
+    #contact_info span{
+        display: block;
+        width: 100%;
+        overflow-wrap: break-word;
+        word-break: break-all;
+        line-height: 1;
+    }
+
+
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    * {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #ml_project,
+    #cpp_project,
+    #program_skill,
+    #ml_skill,
+    #dl_skill,
+    #tool_skill,
+    #contact_info {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+}
